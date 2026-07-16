@@ -1,4 +1,4 @@
-# Pregunta 1. Tamaño de muestra
+# Ejercicio 1
 
 ## Enunciado
 
