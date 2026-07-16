@@ -1,8 +1,8 @@
-## Ejercicio 2
+# Ejercicio 2
 
 El Dr. Ross Darrow plantea dos hipótesis relacionadas con los efectos de la nicotina sobre el ritmo cardíaco y el consumo diario de cigarrillos en personas fumadoras. A continuación, se formulan las hipótesis estadísticas correspondientes para cada situación.
 
-### a) Ritmo cardíaco en fumadores y no fumadores
+### - Ritmo cardíaco en fumadores y no fumadores
 
 El investigador considera que los fumadores presentan, en promedio, un ritmo cardíaco mayor que los no fumadores. Se conoce que el ritmo cardíaco promedio de los no fumadores es de **78 pulsaciones por minuto**.
 
@@ -20,7 +20,7 @@ Corresponde realizar una **prueba de hipótesis para una media poblacional**, un
 
 ---
 
-### b) Consumo de cigarrillos después del cambio de marca
+### - Consumo de cigarrillos después del cambio de marca
 
 El Dr. Ross Darrow plantea que los fumadores incrementarán el número de cigarrillos consumidos por día al cambiar una marca con alto contenido de nicotina por otra con menor contenido de nicotina. Para ello, se evaluará a una muestra de **48 fumadores**, comparando el consumo diario antes y después del cambio de marca.
 
